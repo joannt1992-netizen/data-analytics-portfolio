@@ -12,13 +12,15 @@ I am currently developing my skills in data analytics through hands-on projects 
 01. Global Superstore Analysis
 Objective: Analyse sales performance across different markets, products, and customers.
 Activities:
-- Performed data cleaning and transformation using Python.
-- Used MySQL to query and analyse sales data across markets, products, and customers.
-- Developed an interactive dashboard using Power BI to visualise key findings and business insights.
+- Cleaned and transformed the dataset with Python.
+- Queried the data in MySQL to calculate sales, profit and profit margin by category, product, segment and region.
+- Built a 3-page Power BI dashboard (sales overview, product analysis, customer analysis) with year and region filters. 
+- Findings: $12.64M in sales and a profit margin of 11.62%. Furniture earned only 6.98% margin on $4.1M of sales, against about 14% for Technology and Office Supplies, and the Consumer segment made up about half of total sales.
 
 02. HR Attrition Analysis
-Objective: Analyse employee attrition across different attributes
+Objective: Identify which employee groups (age, job role, overtime, income, tenure) have higher attrition, and how job satisfaction relates to it.
 Activities:
-- Performed data cleaning and transformation using Python.
-- Used MySQL to query and analyse attrition across different attributes.
-- Developed an interactive dashboard using Power BI to visualise key findings and business insights.
+- Cleaned and transformed the IBM HR dataset (1,470 employees) with Python.
+- Queried the data in MySQL, using aggregations, CASE WHEN bands and percentage calculations, to compare attrition by age, job role, overtime, income and tenure.
+- Built a 3-page Power BI dashboard. 
+- Findings: overall attrition was 16.12%, with overtime workers (30.53%) and the lowest income band (54.55%) well above average.
