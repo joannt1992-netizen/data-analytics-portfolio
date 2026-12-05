@@ -12,7 +12,7 @@ I am currently developing my skills in data analytics through hands-on projects 
 01. Global Superstore Analysis
 Objective: Analyse sales performance across different markets, products, and customers.
 Activities:
-- Cleaned and transformed the dataset with Python.
+- Cleaned and transformed the dataset (51,290 rows) with Python.
 - Queried the data in MySQL to calculate sales, profit and profit margin by category, product, segment and region.
 - Built a 3-page Power BI dashboard (sales overview, product analysis, customer analysis) with year and region filters. 
 - Findings: $12.64M in sales and a profit margin of 11.62%. Furniture earned only 6.98% margin on $4.1M of sales, against about 14% for Technology and Office Supplies, and the Consumer segment made up about half of total sales.
