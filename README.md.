@@ -15,3 +15,10 @@ Activities:
 - Performed data cleaning and transformation using Python.
 - Used MySQL to query and analyse sales data across markets, products, and customers.
 - Developed an interactive dashboard using Power BI to visualise key findings and business insights.
+
+02. HR Attrition Analysis
+Objective: Analyse employee attrition across different attributes
+Activities:
+- Performed data cleaning and transformation using Python.
+- Used MySQL to query and analyse attrition across different attributes.
+- Developed an interactive dashboard using Power BI to visualise key findings and business insights.
